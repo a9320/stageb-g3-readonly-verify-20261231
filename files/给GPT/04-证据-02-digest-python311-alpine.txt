@@ -1,0 +1,74 @@
+== G3 read-only verify: python:3.11-alpine digest / platform / registry domains ==
+ts=2026-12-31T12:22:59.458651+08:00
+host_os=Windows (python urllib; no Docker Engine; no image pull)
+dns:
+  auth.docker.io -> 198.18.0.90
+  registry-1.docker.io -> 198.18.0.91
+  production.cloudflare.docker.com -> 198.18.0.92
+  dl-cdn.alpinelinux.org -> 198.18.0.93
+  pypi.org -> 198.18.0.94
+  files.pythonhosted.org -> 198.18.0.95
+
+[1] auth.docker.io token OK (http=200, token_len=2698, expires_in=300)
+
+[2] GET https://registry-1.docker.io/v2/library/python/manifests/3.11-alpine
+  http=200
+  content-type=application/vnd.oci.image.index.v1+json
+  Docker-Content-Digest=sha256:66efe2080936ef8bc36355278e0df15159d1287a020af34176d0079e9b8d4586
+  body_sha256=66efe2080936ef8bc36355278e0df15159d1287a020af34176d0079e9b8d4586
+  body_bytes=10301
+  mediaType=application/vnd.oci.image.index.v1+json  manifests=16
+  manifests list:
+  - linux/amd64 digest=sha256:7daf79ce858583aa9d034191ef659bb8389b0a6e0782515dd4e91604360de332
+  - unknown/unknown digest=sha256:f853cb637836cbc3e3c526bd746eb7143d2ab4411312a9f6e67034600c27dd63 [ATTESTATION]
+  - linux/arm/v6 digest=sha256:e232099028b24521dfe974c7bdce2e21b892e73a42daa78eae4e93d57abc1106
+  - unknown/unknown digest=sha256:8f0e4570f8845f69f274514d5e186c3f31100169ff751d82f4b6e71fa8a93f8b [ATTESTATION]
+  - linux/arm/v7 digest=sha256:a701fc410a522bcc8d5a2c313eeb118fc046fffc77b7b7a40978731466dc1151
+  - unknown/unknown digest=sha256:32b73c0b0f38dde37bf706d5fd581421fd07bec0221795f966e9365bfc437af6 [ATTESTATION]
+  - linux/arm64/v8 digest=sha256:6613e2986ed2a8d79b8b17027fc27c4b7e0a1990a2f9c506a76bfc954f7839eb
+  - unknown/unknown digest=sha256:d6ac484574789f3d13695b2d665219f29b068c5950fe6eef5e252b3b0f7ee0bc [ATTESTATION]
+  - linux/386 digest=sha256:1b204dcab6765db68359e0fb93bcbb13db36ef5fb87bc0003a3c8f18f5dea03f
+  - unknown/unknown digest=sha256:e9da77c3c6eb022c709fb191db5aaabea34d622f8861454ad7b235838c645bb5 [ATTESTATION]
+  - linux/ppc64le digest=sha256:0039fab72a1fd9f4f5bbc7a16ca639ec6267c2cf3a6f5433826d7d9d56e2f8c8
+  - unknown/unknown digest=sha256:a222d67d1b652796a9403c9fdc556f37902a3e6783d1be6cd3fdc9bfb6209eee [ATTESTATION]
+  - linux/riscv64 digest=sha256:69f5bd92355e4f58cc14732084c5863bb1ae69d2ba9227f0a2edf3e4b13e274d
+  - unknown/unknown digest=sha256:35bbfc2132b307fae26da75b9cce8a205d52c5936d0474a49a8dddc1105c3a92 [ATTESTATION]
+  - linux/s390x digest=sha256:21024237cdf605c576b3382be197daa9b8ef1e009f7a327e8c85adbd7ecbb661
+  - unknown/unknown digest=sha256:9e8b0641e5a4d1ebb71dc39d529d40ebbdae61a8aa2f6551df3fecd70b94790e [ATTESTATION]
+
+[3] linux/amd64 manifest digest = sha256:7daf79ce858583aa9d034191ef659bb8389b0a6e0782515dd4e91604360de332
+  http=200  content-type=application/vnd.oci.image.manifest.v1+json
+  Docker-Content-Digest=sha256:7daf79ce858583aa9d034191ef659bb8389b0a6e0782515dd4e91604360de332
+  mediaType=application/vnd.oci.image.manifest.v1+json
+  config.digest=sha256:0d95aae90526657ded576825fc782a346e8d3adad0fc93968e36513a2caadeeb (size=5282)
+  layers=4  total_compressed_size=20458139
+    layer[0] digest=sha256:da0a1c98e295b19bf90c5840431e659b00b7b814a34fb0f154b38040131cf2a1 size=3873817
+    layer[1] digest=sha256:19a91ef7d953f50d684fd65e18387fc02825e4448fd7f672c509fed09e9c1bf0 size=412019
+    layer[2] digest=sha256:cf0c19016e9845a08cfb3074025e86e2cf81172411e68b8f05a28b555c7cb051 size=16172054
+    layer[3] digest=sha256:17a379cb28c73530a4c0fad41cf2d78079df76938d611bf5d21790798a971f95 size=249
+
+[4] blob HEAD https://registry-1.docker.io/v2/library/python/blobs/sha256:0d95aae90526657ded576825fc782a346e8d3adad0fc93968e36513a2caadeeb (no redirect follow)
+  http=307
+  content-type=application/octet-stream  content-length=0
+  location=https://production.cloudfront.docker.com/registry-v2/docker/registry/v2/blobs/sha256/0d/0d95aae90526657ded576825fc782a346e8d3adad0fc93968e36513a2caadeeb/data?Expires=1798693987&Signature=ns31wuxe9e~pdkyoKujbcRZyNcRRWuWmUJy0Z4jKWlW7LYZJUPm6eSvtqRcEeBySqTIKW-~2lJu~91WCpGiZpbwRVRTRQWNdsazzuRdhjNfEx7beRPHt7Pu~TuaGyLnk~2KZS1crMZX8oBLchD4mx5rZowirGjUtIWJt64U0d-7SNapbk8CuNkNMkq02OmsO9CDO6zqdq~NdTruOkIwcd8J98-SLqTdKH-AlEdCrs8JmuWY3CJiRJ9YulrAVeI6NZyTg7Vx-iU8376ftYPX9CwY8bPIuBhvAFuVvhNXxvVzsxqkAgZUwSd3Oj0GOdPf4rnf0UtDX1EdI7S-EhRItuA__&Key-Pair-Id=K31B9XRZB58O8Z
+  location_host=production.cloudfront.docker.com
+
+[5] cross-check hub.docker.com tag API http=200 digest=sha256:66efe2080936ef8bc36355278e0df15159d1287a020af34176d0079e9b8d4586
+  hub images[amd64]: digest=sha256:7daf79ce858583aa9d034191ef659bb8389b0a6e0782515dd4e91604360de332 os=linux arch=amd64 variant=None size=20458139 status=active
+
+[6] related source host reachability (HEAD, read-only)
+  HEAD https://dl-cdn.alpinelinux.org/alpine/latest-stable/main/x86_64/APKINDEX.tar.gz -> http=200
+  HEAD https://pypi.org/simple/flask/ -> http=200
+  HEAD https://files.pythonhosted.org/ -> http=404
+
+== SUMMARY ==
+python:3.11-alpine index digest (multi-arch) = sha256:66efe2080936ef8bc36355278e0df15159d1287a020af34176d0079e9b8d4586
+python:3.11-alpine linux/amd64 manifest digest = sha256:7daf79ce858583aa9d034191ef659bb8389b0a6e0782515dd4e91604360de332
+python:3.11-alpine linux/amd64 config digest = sha256:0d95aae90526657ded576825fc782a346e8d3adad0fc93968e36513a2caadeeb
+Pinned Dockerfile form (amd64): FROM python:3.11-alpine@sha256:7daf79ce858583aa9d034191ef659bb8389b0a6e0782515dd4e91604360de332
+
+== extra: registry auth challenge + PyPI file host ==
+ts=2026-12-31T12:23:48.772574+08:00
+GET https://registry-1.docker.io/v2/ -> http=401
+WWW-Authenticate: Bearer realm="https://auth.docker.io/token",service="registry.docker.io"
+pypi.org/pypi/flask/json http=200  file_hosts=['files.pythonhosted.org']  n_files=2
