@@ -1,0 +1,92 @@
+== G3 read-only verify: environment + supervision scripts ==
+2026-12-31T12:24:16+08:00
+== identity / platform ==
+uid=0(root) gid=0(root) groups=0(root)
+Linux LAPTOP-7UVF08QB 6.6.114.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Mon Dec  1 20:46:23 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+x86_64
+PRETTY_NAME="Ubuntu 24.04 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04 LTS (Noble Numbat)"
+== systemd / cgroup ==
+systemd
+systemd 255 (255.4-1ubuntu8)
+cgroup2fs
+drwxr-xr-x 21 root root 0 Dec 31 12:24 /sys/fs/cgroup/system.slice
+leftover g1e/g2/g3 scope units:
+(none)
+== docker baseline (must stay stopped+masked) ==
+Docker version 29.10.2, build 57d3ebd
+masked
+masked
+masked
+inactive
+inactive
+inactive
+no dockerd/containerd processes
+== supervision script sha256 (WSL /root/g1) ==
+-rw-r--r-- 1 root root 6657 Dec 30 13:54 /root/g1/g1c_allowlist_proxy.py
+-rwxr-xr-x 1 root root  644 Dec 30 14:15 /root/g1/g1c_apply_isolation.sh
+-rw-r--r-- 1 root root 9121 Dec 30 14:11 /root/g1/g1e_harness.py
+-rw-r--r-- 1 root root 5220 Dec 30 14:11 /root/g1/g1e_s1.py
+-rw-r--r-- 1 root root 3445 Dec 30 14:11 /root/g1/g1e_s2.py
+-rw-r--r-- 1 root root 4091 Dec 30 14:11 /root/g1/g1e_watchdog.py
+1d522dd1456a99cf3152987bd8f8162cbb776943de9841650901130a0930773c  /root/g1/g1e_watchdog.py
+b91cc5f94f7b01261956dd07356a0a31345c61e452862e39c59775b47699797b  /root/g1/g1e_s1.py
+57daf411ee8fa71d789402e40e942458cfd1dd6f4aaeec0b8051009848da7264  /root/g1/g1e_s2.py
+49043347700cca2c0cac3d221f517024cd64b71af091363c2e83539da08033e6  /root/g1/g1e_harness.py
+63eac81fe33e59e48a44d4b6318081b828aecccf04263e533b94f7bd99e9dcaa  /root/g1/g1c_apply_isolation.sh
+3b9982edd547810fc287d5e13d9c7a1281367fcefc3b5c518cb1133da105ceed  /root/g1/g1c_allowlist_proxy.py
+== G2-accepted isolation/proxy scripts (/root/g2) ==
+-rw-r--r-- 1 root root 6505 Dec 30 22:29 /root/g2/g1c_allowlist_proxy.py
+-rw-r--r-- 1 root root  644 Dec 30 22:29 /root/g2/g1c_apply_isolation.sh
+63eac81fe33e59e48a44d4b6318081b828aecccf04263e533b94f7bd99e9dcaa  /root/g2/g1c_apply_isolation.sh
+abfaea7a818f869fe2b0fd58aee027b2e2239115c2fc9d39d06e26b5140bb516  /root/g2/g1c_allowlist_proxy.py
+== budget monitor in WSL? ==
+ls: cannot access '/root/g1/g1e_budget_monitor.py': No such file or directory
+NOT in WSL (Windows-hosted script only: workspace ic27-tmp/g1-20261230/scripts/g1e_budget_monitor.py)
+== CLI help (argparse usage only; no monitors started) ==
+usage: g1e_watchdog.py [-h] --unit UNIT [--deadline DEADLINE] --log LOG
+                       --heartbeat HEARTBEAT [--poll POLL]
+
+options:
+  -h, --help            show this help message and exit
+  --unit UNIT
+  --deadline DEADLINE
+  --log LOG
+  --heartbeat HEARTBEAT
+  --poll POLL
+---
+usage: g1e_s1.py [-h] --unit UNIT --watchdog-hb WATCHDOG_HB --budget-state
+                 BUDGET_STATE --log LOG --heartbeat HEARTBEAT --block-file
+                 BLOCK_FILE [--stop-fail] [--wd-stale WD_STALE]
+                 [--budget-stale BUDGET_STALE] [--poll POLL]
+
+options:
+  -h, --help            show this help message and exit
+  --unit UNIT
+  --watchdog-hb WATCHDOG_HB
+  --budget-state BUDGET_STATE
+  --log LOG
+  --heartbeat HEARTBEAT
+  --block-file BLOCK_FILE
+  --stop-fail
+  --wd-stale WD_STALE
+  --budget-stale BUDGET_STALE
+  --poll POLL
+---
+usage: g1e_s2.py [-h] --unit UNIT --s1-hb S1_HB --log LOG --heartbeat
+                 HEARTBEAT --block-file BLOCK_FILE [--s1-stale S1_STALE]
+                 [--poll POLL]
+
+options:
+  -h, --help            show this help message and exit
+  --unit UNIT
+  --s1-hb S1_HB
+  --log LOG
+  --heartbeat HEARTBEAT
+  --block-file BLOCK_FILE
+  --s1-stale S1_STALE
+  --poll POLL
+== py version ==
+Python 3.12.3
