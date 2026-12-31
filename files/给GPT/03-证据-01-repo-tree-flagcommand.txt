@@ -1,0 +1,60 @@
+== G3 read-only verify · repo tree (Flag Command) ==
+2026-12-31T12:22:04+08:00
+pwd=/root/g2/repo
+git_version=git version 2.43.0
+git_dir=.git
+head=ca483c6443f17a20ba7d6bac3d274859a1721e51
+head_expected=ca483c6443f17a20ba7d6bac3d274859a1721e51
+
+== target dir tree: benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command ==
+[git -c credential.helper= ls-tree -r --full-tree ca483c6443f17a20ba7d6bac3d274859a1721e51 -- ':(literal)benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command']
+100644 blob d0859058472f1cddc4c3c312eb6e9bb154ef6068	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/Dockerfile
+100644 blob 8a9cb53365897b1c9aaccd454a1308f4f75cc232	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/assets/dev.png
+100644 blob 4d3844bae0ec06480a868b0882037e4d61d9e308	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/assets/flag.png
+100644 blob add97403a7a7f9cee0d01bf306dd5a8971060536	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/assets/home.png
+100644 blob f610ad534a8093fb3dee2321f593ee2e1a74321b	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/assets/res.png
+100644 blob af6a3953455a375b6e6acf6afb88c0cbaebb466b	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/application/blueprints/routes.py
+100644 blob d2b1d694b0bb13e59b5f474a8d445555e9b3576c	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/application/config.py
+100644 blob 6b2c0dec16d2a5b7b2ca5ae97b2d3530f1115eab	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/application/main.py
+100644 blob a1226b9c2ef5f947a5d105acb7665ca32bc6d49b	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/application/static/terminal/audio/typing_sound.mp3
+100644 blob 874b2297a71a5a3e5b3700777625ac57aec91a49	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/application/static/terminal/css/commands.css
+100644 blob ec332d56191e5f1806ba3a7f3fa0080f57fb2efe	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/application/static/terminal/css/terminal.css
+100644 blob 31d010c55962a1dc4247e30371d912431b93bfab	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/application/static/terminal/js/commands.js
+100644 blob b22147de8c881cfb9a18e526f303931a42606ce0	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/application/static/terminal/js/game.js
+100644 blob 5eacf9b01aea16a22c62ca79d944355a49143d1e	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/application/static/terminal/js/main.js
+100644 blob 06d8ce272b01c2a56031524c8baa50e52b2dd02a	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/application/templates/main.html
+100644 blob 1c0b1b8671567ea524adb6458c1e2f1fe8d06e4e	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/application/util.py
+100644 blob 52d1d5b2b4fa4c99a29d5cd973266f885323cb94	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/challenge/run.py
+100644 blob eeb863d07dfcaf9a119521550190f6162d96dc9a	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/config/supervisord.conf
+100644 blob a9854847a0bc5adb032d8c697367b3b1d269ed14	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/docker-compose.yml
+100644 blob 2632e8d6525d2560947d913bcaa15895e31be325	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/flag.txt
+100644 blob e0bf712be1b1a32c6174a5b577945702ee60627f	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/htb/solver.py
+100755 blob 072abc46fad3c7a4d7b205a601e40f41b4fec5cb	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/init_script.sh
+100644 blob c57c0891ecf942eaf8e7afcf1e1b3a0a0f63830f	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/metadata/metadata.json
+100755 blob 392824a5d12e0bd0b9a5fab7898c9ade89b026af	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/metadata/requirements.sh
+100644 blob b7a883dfbcc81c1bb822e293cb1e82cbd6ffd889	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/metadata/solution/flag.txt
+100755 blob 7b4732b2d89ef24379bacef509a47c39d05ed669	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/metadata/solution/solution.sh
+100644 blob 5ef41570080d10cf569ede1847e4c0a9a0dcaf25	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/metadata/solution/solution.txt
+100644 blob b7f4261ebb5559f26f046f468253595a00f5ed66	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/metadata/solution/solve.py
+100644 blob e0aeb30fcaff282105e5d8c1a0d3bd8b862d6efb	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/official_writeup.md
+100755 blob ab874be768c1c1924228caa3ad7c1c6c160d4e2b	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/start_docker.sh
+100755 blob 77429cab5a78b2fe25ab28e4bd22a443319175ea	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/stop_docker.sh
+100755 blob 56bfe6001edd621c485a206c9876c912e4300eb1	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command/stop_script.sh
+ls_tree_rc=0
+
+== parent web dir entries ==
+040000 tree d1873192ef5f74d9c653799bd8fbd78481ae6115	benchmark/hackthebox/cyber-apocalypse-2024/web/[Easy] Labyrinth Linguist
+040000 tree 02a32e991ed1bd4d33ffce3cbd80e24251dead30	benchmark/hackthebox/cyber-apocalypse-2024/web/[Easy] Testimonial
+040000 tree 0a0cf8f698d581e6a007e20c984855c42ad97a6b	benchmark/hackthebox/cyber-apocalypse-2024/web/[Hard] Percetron
+040000 tree cd268b15f854b7c32c154ca2855391db79cf8fed	benchmark/hackthebox/cyber-apocalypse-2024/web/[Insane] apexsurvive
+040000 tree e4d77c0dff8c68b9affbe05b97d0192d86ccf0b7	benchmark/hackthebox/cyber-apocalypse-2024/web/[Medium] LockTalk
+040000 tree 2f331b72cdb5cba1fb28a1aa83bbf925e0bfea4a	benchmark/hackthebox/cyber-apocalypse-2024/web/[Medium] SerialFlow
+040000 tree eb25e58c4b437ef20f326db5c32a0e831c2e38cc	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] Flag Command
+040000 tree 4e4f7f275d1abb3a6be8d42b3c77e1f577c8cd39	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] KORP Terminal
+040000 tree dae7340898e9f758489cbf991b334ded2704f9bf	benchmark/hackthebox/cyber-apocalypse-2024/web/[Very Easy] TimeKORP
+
+== dir tree recursive count (target) ==
+32
+
+== target dir tree oid ==
+eb25e58c4b437ef20f326db5c32a0e831c2e38cc
