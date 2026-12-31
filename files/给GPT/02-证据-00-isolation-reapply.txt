@@ -1,0 +1,20 @@
+== isolation re-apply (G1 protocol) ==
+2026-12-31T12:25:21+08:00
+63eac81fe33e59e48a44d4b6318081b828aecccf04263e533b94f7bd99e9dcaa  /root/g2/g1c_apply_isolation.sh
+abfaea7a818f869fe2b0fd58aee027b2e2239115c2fc9d39d06e26b5140bb516  /root/g2/g1c_allowlist_proxy.py
+isolation_applied GW=172.18.16.1 DEV=eth0
+rc=0
+-- ip rule show --
+0:	from all lookup local
+100:	from all fwmark 0x1 lookup 100
+32766:	from all lookup main
+32767:	from all lookup default
+-- ip route show --
+172.18.16.0/20 dev eth0 proto kernel scope link src 172.18.16.100 
+-- ip route show table 100 --
+default via 172.18.16.1 dev eth0 
+-- ip -6 route show --
+fe80::/64 dev eth0 proto kernel metric 256 pref medium
+-- rp_filter all/eth0 --
+0
+0
