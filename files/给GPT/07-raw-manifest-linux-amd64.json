@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.manifest.v1+json",
+  "config": {
+    "mediaType": "application/vnd.oci.image.config.v1+json",
+    "digest": "sha256:0d95aae90526657ded576825fc782a346e8d3adad0fc93968e36513a2caadeeb",
+    "size": 5282
+  },
+  "layers": [
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:da0a1c98e295b19bf90c5840431e659b00b7b814a34fb0f154b38040131cf2a1",
+      "size": 3873817
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:19a91ef7d953f50d684fd65e18387fc02825e4448fd7f672c509fed09e9c1bf0",
+      "size": 412019
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:cf0c19016e9845a08cfb3074025e86e2cf81172411e68b8f05a28b555c7cb051",
+      "size": 16172054
+    },
+    {
+      "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+      "digest": "sha256:17a379cb28c73530a4c0fad41cf2d78079df76938d611bf5d21790798a971f95",
+      "size": 249
+    }
+  ],
+  "annotations": {
+    "com.docker.official-images.bashbrew.arch": "amd64",
+    "org.opencontainers.image.base.digest": "sha256:4982316723c1242097cdb63f1362899011d8f95168da8a619a774453b7d9e1c1",
+    "org.opencontainers.image.base.name": "alpine:3.25",
+    "org.opencontainers.image.created": "2026-12-16T02:47:17Z",
+    "org.opencontainers.image.revision": "fe8f639a49fc86ff2976eabe836322d4c6ccc360",
+    "org.opencontainers.image.source": "https://github.com/docker-library/python.git#fe8f639a49fc86ff2976eabe836322d4c6ccc360:3.11/alpine3.25",
+    "org.opencontainers.image.url": "https://hub.docker.com/_/python",
+    "org.opencontainers.image.version": "3.11.18-alpine3.25"
+  }
+}
